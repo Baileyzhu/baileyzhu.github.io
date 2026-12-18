@@ -1,13 +1,13 @@
 ---
-title: "Ultrasound Prosthetic"
-excerpt: "A customized device for the operation of ultrasound probes."
+title: "MicroFluidiv Device"
+excerpt: "Using highly precise VPP to sort tiny particles."
 header: 
-  image: assets/img/3D-printing-pliers.JPG
-  teaser: assets/img/plier_final_horizontal.jpeg
+  image: assets/img/
+  teaser: assets/img/
 gallery:
-  - image_path: assets/img/plier_CAD_Assembly.png
-  - image_path: assets/img/plier_first_try.jpeg
-  - image_path: assets/img/plier.gif
+  - image_path: 
+  - image_path: 
+  - image_path: 
 
 ---
 
