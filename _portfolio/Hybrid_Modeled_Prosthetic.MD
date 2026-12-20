@@ -131,4 +131,14 @@ There are many ways that this design could improve, which includes but isn't lim
 - I definitely preferred the resin print, which I wasn't able to use for the final iteration due to time constraints.
  
 ---
+
+## Gallery
  
+**Printed model on its own**
+ 
+| | | |
+| :---: | :---: | :---: |
+| <img src="/assets/img/TPU_Strap.jpeg" alt="TPU Strap iterations" width="250"> | <img src="/assets/img/Ellie_iterations.jpeg" alt="Iterations" width="250"> | <img src="/assets/img/Ellie_Final_Closeup.jpeg" alt="Close-up of final iteration" width="250"> |
+| *TPU Strap iterations* | *Device iterations* | *Close-up of final iteration* |
+ 
+
