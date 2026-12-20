@@ -19,7 +19,7 @@ Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the
  
 One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
 
-<img src="assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
+<img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
 
 ---
  
@@ -39,7 +39,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
  
 **Goal.** I wanted the largest possible gap between the small and large particle positions so each outlet could catch one size. The gap grows with $R_E/R_S$, so I made the enhancing segment long and narrow, which raises $R_E$. I kept the pinch at a 2:1 width to height ratio and the broad segment above 10:1. A wide, shallow channel keeps the flow laminar. A 1.5 mm height also lets the 150 µm particles pass without clogging and keeps the mold easy to print and release.
 
-![Diagram of device with key dimensions noted.](assets/img/Fluidic_Measurements.png)
+![Diagram of device with key dimensions noted.](/assets/img/Fluidic_Measurements.png)
 *Diagram of device with key dimensions noted.*
 | Feature | Dimension (mm) |
 | --- | --- |
@@ -73,7 +73,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
  
 **Why parylene?** Resin molds leach photoinitiators that poison the platinum catalyst in PDMS, so the PDMS stays uncured at the mold surface ([Venzac et al., 2021](https://doi.org/10.1021/acs.analchem.0c04944)). PDMS also sticks to resin molds. Parylene is a thin vapor-deposited film that coats the whole mold surface. 
 
-| ![Mold](assets/img/Fluidic_Cast.jpeg) | ![Device](assets/img/Fluidic_Print.jpeg) |
+| ![Mold](/assets/img/Fluidic_Cast.jpeg) | ![Device](/assets/img/Fluidic_Print.jpeg) |
 | :---: | :---: |
 | *Figure 1. Resin-printed mold.* | *Figure 2. Final device on glass.* |
 
@@ -81,7 +81,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 ## Setup
  
 Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
-| ![Setup](assets/img/Fluidic_Setup.jpeg) | ![Device](assets/img/Fluidic_Particle_Solution.jpeg) |
+| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device](/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
 ---
  
@@ -93,7 +93,7 @@ The device did not sort the particles into separate outlets. By eye, the large p
  
 The device also leaked. The very small channel features likely did not print cleanly or did not bond to the glass, and the leak changed the flow through the device. Because the flow was not what we set, we cannot judge the design from this test.
 
-| ![Result](assets/img/Fluidic_Results.png) | ![Device](assets/img/Fluidic_Leak.jpeg) |
+| ![Result](/assets/img/Fluidic_Results.png) | ![Device](/assets/img/Fluidic_Leak.jpeg) |
 | :---: | :---: |
 | *Figure 1. Displacement of large particles.* | *Figure 2. Evidence of leak.* |
 
