@@ -2,12 +2,12 @@
 title: "MicroFluidic Device"
 excerpt: "Using highly precise VPP to sort tiny particles."
 header: 
-  image: assets/img/
-  teaser: assets/img/
+  image: assets/img/Fluidic_Setup.jpeg
+  teaser: assets/img/Fluidic_Results.png
 gallery:
-  - image_path: 
-  - image_path: 
-  - image_path: 
+  - image_path: assets/img/Fluidic_Setup.jpeg
+  - image_path: assets/img/Fluidic_Syringe_Pump.jpeg
+  - image_path: assets/img/Fluidic_Particle_Solution.jpeg
 
 ---
 
@@ -18,7 +18,8 @@ Pinched flow fractionation (PFF) sorts particles by size using only laminar flow
 Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the sink) removes most of the buffer. The other path (the enhancing segment) carries only the thin particle stream and spreads it a second time. This increased separation by up to 70% in the original study ([Vig & Kristensen, 2008](https://doi.org/10.1063/1.3028652)).
  
 One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
- 
+
+<img src="assets/img/Flu" alt="Short description" width="400">
 ---
  
 ## Design
@@ -69,8 +70,12 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 8. Peel off the PDMS, plasma treat it and a glass slide, and press them together.
 9. Attach barbs and tubing, prime the device, and remove bubbles.
  
-**Why parylene?** Resin molds leach photoinitiators that poison the platinum catalyst in PDMS, so the PDMS stays uncured at the mold surface ([Venzac et al., 2021](https://doi.org/10.1021/acs.analchem.0c04944)). PDMS also sticks to resin molds. Parylene is a thin vapor-deposited film that coats the whole mold surface. [Confirm with your course notes: it blocks the leached chemicals and makes the PDMS release cleanly.]
- 
+**Why parylene?** Resin molds leach photoinitiators that poison the platinum catalyst in PDMS, so the PDMS stays uncured at the mold surface ([Venzac et al., 2021](https://doi.org/10.1021/acs.analchem.0c04944)). PDMS also sticks to resin molds. Parylene is a thin vapor-deposited film that coats the whole mold surface. 
+
+| ![Mold](assets/img/Fluidic_Cast.jpeg) | ![Device](assets/img/Fluidic_Print.jpeg) |
+| :---: | :---: |
+| *Figure 1. Resin-printed mold.* | *Figure 2. Final device on glass.* |
+
 ---
  
 ## Results and Next Steps
