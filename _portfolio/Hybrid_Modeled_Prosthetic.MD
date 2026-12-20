@@ -1,9 +1,9 @@
 ---
-title: "Prosthetic Ultrasound Probe Holder"
-excerpt: "A customized design for a nurse to operate an ultrasound probe."
+title: "Hybrid-Modeled Prosthetic"
+excerpt: "Customized device to help a nurse operate ultrasound probes."
 header: 
-  image: assets/img/Ellie_testing.jpeg
-  teaser: assets/img/
+  image: /assets/img/Ellie_testing.jpeg
+  teaser: /assets/img/Ellie_Final2.jpeg
 
 ---
 
@@ -98,11 +98,13 @@ My second iteration was with Tough 1500 resin to have higher part precision and 
 For my final model, I printed in PLA on the 3D printers. This final model included a slight curve on the mount to better fit the probe, a better-placed pinch point, and a slot for a wide strap. I obtained a wide elastic strap to wrap around her hand, which would be permanently sewn at the correct size to be easy to put on yet stable. I also iterated the TPU straps until they best fit the two probes we had. This model incorporated my initial adjustable strap idea, an effective and simple turning mechanism, and the comfort of an elastic band.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Final1.jpeg" alt="First detent iteration with features" width="400">
+  <img src="/assets/img/Ellie_Final1.jpeg" alt="Final detent iteration with features" width="400">
 </p>
- <img src="/assets/img/Ellie_Final2.jpeg" alt="First detent iteration with features" width="400">
+ <img src="/assets/img/Ellie_Final2.jpeg" alt="Final detent iteration with features" width="400">
 </p>
-<p align="center"><em>Final iteration.</em></p>
+ <img src="/assets/img/Ellie_Final_Closeup2.jpeg" alt="Final detent iteration with features" width="400">
+</p>
+<p align="center"><em>Final iteration of Ellie's device.</em></p>
 
  ##Fusion Model
 
@@ -136,7 +138,7 @@ There are many ways that this design could improve, which includes but isn't lim
  
 | | | |
 | :---: | :---: | :---: |
-| <img src="/assets/img/TPU_Strap.jpeg" alt="TPU Strap iterations" width="250"> | <img src="/assets/img/Ellie_iterations.jpeg" alt="Iterations" width="250"> | <img src="/assets/img/Ellie_Final_Closeup.jpeg" alt="Close-up of final iteration" width="250"> |
+| <img src="/assets/img/TPU_Straps.jpeg" alt="TPU Strap iterations" width="250"> | <img src="/assets/img/TPU_iterations.jpeg" alt="Iterations" width="250"> | <img src="/assets/img/Ellie_Final_Closeup.jpeg" alt="Close-up of final iteration" width="250"> |
 | *TPU Strap iterations* | *Device iterations* | *Close-up of final iteration* |
  
 
