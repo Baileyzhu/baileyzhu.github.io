@@ -10,6 +10,12 @@ gallery:
   - image_path: assets/img/Fluidic_Particle_Solution.jpeg
 
 ---
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+# Resin-Printed Pinch Flow Fractionation Device
 
 ## Introduction
  
