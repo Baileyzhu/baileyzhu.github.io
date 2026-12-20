@@ -34,13 +34,14 @@ $$y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\, r_p$$
 The hydraulic resistance of a rectangular channel:
  
 $$R = \frac{12\,\eta\,L}{w\,h^3\,\left(1 - 0.63\,\dfrac{h}{w}\right)}$$
- 
+
 Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide part), $R_S$ is the resistance of the sink, $d_E$ is the width of the wide enhancing section, $w_p$ is the pinch width, and $r_p$ is the particle radius.
  
 **Goal.** I wanted the largest possible gap between the small and large particle positions so each outlet could catch one size. The gap grows with $R_E/R_S$, so I made the enhancing segment long and narrow, which raises $R_E$. I kept the pinch at a 2:1 width to height ratio and the broad segment above 10:1. A wide, shallow channel keeps the flow laminar. A 1.5 mm height also lets the 150 µm particles pass without clogging and keeps the mold easy to print and release.
 
 ![Diagram of device with key dimensions noted.](/assets/img/Fluidic_Measurements.png)
 *Diagram of device with key dimensions noted.*
+
 | Feature | Dimension (mm) |
 | --- | --- |
 | Channel height | 1.5 |
@@ -81,13 +82,13 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 ## Setup
  
 Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
-| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device (/assets/img/Fluidic_Particle_Solution.jpeg) |
+| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device] (/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
 ---
  
 ## Results and Next Steps
 
-{% include video id="yijnhEEETzg" provider="youtube" %}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yijnhEEETzg" title="PFF device test" frameborder="0" allowfullscreen></iframe>
 
 The device did not sort the particles into separate outlets. By eye, the large particles moved toward the position we calculated (about 2.6 mm), so the enhancing segment appears to be working, but the outlet channels were too narrow. The narrow outlets resisted flow, and the large particles were pulled into the top outlet instead of reaching their own.
  
@@ -109,5 +110,5 @@ Changes for the next version:
  
 1. Yamada, M.; Nakashima, M.; Seki, M. Pinched Flow Fractionation: Continuous Size Separation of Particles Utilizing a Laminar Flow Profile in a Pinched Microchannel. *Anal. Chem.* **2004**, *76* (18), 5465–5471. [https://doi.org/10.1021/ac049863r](https://doi.org/10.1021/ac049863r)
 2. Vig, A. L.; Kristensen, A. Separation Enhancement in Pinched Flow Fractionation. *Appl. Phys. Lett.* **2008**, *93* (20), 203507. [https://doi.org/10.1063/1.3028652](https://doi.org/10.1063/1.3028652)
-3. Takagi, J.; Yamada, M.; Yasuda, M.; Seki, M. Continuous Particle Separation in a Microchannel Having Asymmetrically Arranged Multiple Branches. *Lab Chip* **2005**, *5* (778–784). [https://doi.org/10.1039/b501885d](https://doi.org/10.1039/b501885d)
-4. Venzac, B.; Deng, S.; Mahmoud, Z.; Lenferink, A.; Costa, A.; Bray, F.; Otto, C.; Rolando, C.; Le Gac, S. PDMS Curing Inhibition on 3D-Printed Molds: Why? Also, How to Avoid It? *Anal. Chem.* **2021**, *93* (7180–7187). [https://doi.org/10.1021/acs.analchem.0c04944](https://doi.org/10.1021/acs.analchem.0c04944)
+3. Takagi, J.; Yamada, M.; Yasuda, M.; Seki, M. Continuous Particle Separation in a Microchannel Having Asymmetrically Arranged Multiple Branches. *Lab Chip* **2005**, *5* (7), 778–784. [https://doi.org/10.1039/b501885d](https://doi.org/10.1039/b501885d)
+4. Venzac, B.; Deng, S.; Mahmoud, Z.; Lenferink, A.; Costa, A.; Bray, F.; Otto, C.; Rolando, C.; Le Gac, S. PDMS Curing Inhibition on 3D-Printed Molds: Why? Also, How to Avoid It? *Anal. Chem.* **2021**, *93* (19), 7180–7187. [https://doi.org/10.1021/acs.analchem.0c04944](https://doi.org/10.1021/acs.analchem.0c04944)
