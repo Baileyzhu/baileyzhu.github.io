@@ -25,8 +25,10 @@ Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the
  
 One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
 
-<img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
-*Example of PFF being used for plasma treating.*
+<p align ="center">
+  <img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
+  </p>
+  <<p align="center"><em>Example of PFF being used for plasma treating.</em></p>
 
 ---
  
@@ -89,9 +91,9 @@ Here $$R_E$$ is the resistance of the enhancing segment (narrow part plus wide p
 ## Setup
  
 Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
+
 | ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Solution](/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
----
  
 ## Results and Next Steps
 
