@@ -95,11 +95,21 @@ For my final model, I printed in PLA on FFF 3D printers due to time constraints.
 | ![Final iteration](/assets/img/Ellie_Final1.jpeg) | ![Final iteration](/assets/img/Ellie_Final2.jpeg) | ![Final iteration](/assets/img/Ellie_Final_Closeup2.jpeg) |
 | :---: | :---: | :---: |
 | *Final iteration* | 
- 
-## Fusion Model
+
+## Assembly instructions
+1. Print the mount and the base in a rigid material, and the strap in an elastic material. Remove supports.
+2. Obtain two springs (about 5mm in diameter and 15mm in length) and two steel 5mm balls.
+3. Place the springs in the bores, then press the balls in, compressing the springs. 
+4. Slide on the probe mount lid, using the teeth to hold the ball in. This step can be finicky, so option also is to tape a piece of paper to keep the balls in place temporarily.
+5. Depending on the version, let the cantilever snap in place or screw in an M4 screw (loose enough to allow for rotation).
+6. Attach the desired strap by hooking the keyhole onto the button, across from the pinch point on the mount. Your probe mount is now assembled!
+7. Pull the elastic strap onto to the desired position on hand.
+8. Loop the strap tightly over the probe or desired object and press firmly into pinch point, letting the bumps catch.
+9. Turn by rotating the object to the desired position. If needed, press the probe mount gently into palm before turning.
+
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf7051a70f106455d4?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe> 
- 
+
 ---
 ## Material Choice
  
@@ -116,11 +126,12 @@ The final design uses three materials: PLA for the mount and base, TPU for the s
 There are many ways that this design could improve, which includes but isn't limited to the following:
  
 - I'd replace the cantilever lever to attach the mount to the base with something sturdier, like a screw. The cantilever was too small and broke off, and I used heat set inserts to add an M4 screw, which was more stable but stuck out. This could definitely be incorporated into the design in a smoother fashion.
+- I'd raise the position of the ball bores a little higher for stability.
 - I'd replace the elastic band that I used with a silicone material that would be easier to wipe off.
 - I'd use a more elastic material than 95A/80A TPU for the straps, so that it could be more universal and hold the probes tighter.
 - I definitely preferred the strength, the precision, and general look of the resin print, which I wasn't able to use for the final iteration due to time constraints. Future iterations would be done with VPP. 
 
-Of course, future iterations would be dependent on Ellie's feedback, which I am looking forward to receiving. This project was an wonderful opportunity to explore and demonstrate the applicability of design thinking and digital fabrication. The process of investigating the challenge, brainstorming solutions, iterating and receiving feedback, and prototyping for a real individual need is always incredibly immersive and I learn so much from the hands-on experience. I hope that I can continue to develop these skills and work on similar projects in the future. 
+Of course, future iterations would be dependent on Ellie's feedback, which I am looking forward to receiving. This project was an wonderful opportunity to explore and demonstrate the applicability of design thinking and digital fabrication. The process of investigating the challenge, brainstorming solutions, iterating and receiving feedback, and prototyping for a real individual need is always incredibly immersive and I learn so much from the hands-on experience. I hope that I can continue to develop these skills and work on similar projects in the future!
  
 ---
 
