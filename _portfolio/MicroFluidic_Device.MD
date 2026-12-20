@@ -82,7 +82,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 ## Setup
  
 Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
-| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device] (/assets/img/Fluidic_Particle_Solution.jpeg) |
+| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Solution](/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
 ---
  
