@@ -74,28 +74,21 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 ---
  
 ## Results and Next Steps
- 
+
+*Video: the device during testing. [Watch on YouTube](https://youtu.be/yijnhEEETzg).*
+
 The device did not sort the particles into separate outlets. By eye, the large particles moved toward the position we calculated (about 2.6 mm), so the enhancing segment appears to be working, but the outlet channels were too narrow. The narrow outlets resisted flow, and the large particles were pulled into the top outlet instead of reaching their own.
  
 The device also leaked. The very small channel features likely did not print cleanly or did not bond to the glass, and the leak changed the flow through the device. Because the flow was not what we set, we cannot judge the design from this test.
- 
+
+<img src="assets/img/" alt="Short description" width="400">
+
 Changes for the next version:
  
 - Widen the outlet channels so they do not pull the particle streams off course, and keep them the same width and length so their resistance matches.
 - Increase the smallest channel dimensions, staying inside the printer limits, so they print and bond reliably.
 - Print and test until the device holds pressure without leaking before running particles.
  
----
- 
-## Fusion Model
- 
-
- 
-```html
-<iframe src="YOUR-FUSION-PUBLIC-LINK" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
-```
- 
----
  
 ## Pictures
  
