@@ -2,12 +2,8 @@
 title: "Prosthetic Ultrasound Probe Holder"
 excerpt: "A customized design for a nurse to operate an ultrasound probe."
 header: 
-  image: assets/img/
+  image: assets/img/Ellie_testing.jpeg
   teaser: assets/img/
-gallery:
-  - image_path: 
-  - image_path: 
-  - image_path: 
 
 ---
 
@@ -18,7 +14,14 @@ gallery:
 Ellie is a nurse who works in the Adult Emergency Department at Vanderbilt. She is one-handed: her left hand only has its carpals and metacarpals and is missing its phalanges. She has full function of her wrist, but without functional fingers she is unable to grasp objects with her left hand. Her right hand is fully functional and she has mastered many nursing skills with the use of one hand.
  
 She is seeking to become ultrasound IV trained, a skill that will require additional assistance from her left hand. Ultrasounds are used to locate deeper or harder-to-find veins in patients for testing or medication administration. The ultrasound is operated via a handheld probe and manually scanning the patient's arm. However, Ellie currently has no effective way to hold the probe while simultaneously carrying out other necessary tasks with her other hand.
- 
+
+<div style="text-align: center;">
+  <img src="/assets/img/Ellie_Hand.jpeg" alt="Ellie's left hand" width="400">
+  <p><em>Ellie's hand</em></p>
+   <img src="/assets/img/Ellie_Ultrasound_Probe.jpeg" alt="Ultrasound probe" width="400">
+  <p><em>Ultrasound probe</em></p>
+</div>
+
 ---
  
 ## Top-Down and Hybrid Modeling
@@ -26,11 +29,6 @@ She is seeking to become ultrasound IV trained, a skill that will require additi
 My CAD projects thus far have been built using bottom-up modeling, where I make parts separately and put them together in an assembly file. However, top-down modeling involves designing new parts inside the assembly, which allows designs to be referenced off of existing part geometry. Hybrid modeling involves a mix: parts made outside and inside of the assembly. Top-down modeling was incredibly beneficial for this project because we were able to obtain 3D models of Ellie's hand and the ultrasound probes she would be using. Easy referencing of part geometry was essential in efficiently building highly customized designs like these.
 
 # Design Rationale and Iterations
-
-My first iteration was largely experimental--the 3d scan of Ellie's hand was an incredibly complex model, so 
-
-
-## Design Rationale and Iterations
  
 ### First iteration: adjustable straps and fitted harness
  
