@@ -96,7 +96,7 @@ For my final model, I printed in PLA on the 3D printers. This final model includ
 | :---: | :---: | :---: |
 | *Final iteration* | 
  
- ## Fusion Model
+## Fusion Model
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf7051a70f106455d4?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe> 
  
