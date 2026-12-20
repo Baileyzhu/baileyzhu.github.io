@@ -1,9 +1,9 @@
 ---
-title: "MicroFluidic Device"
+title: "Resin Printed Pinch-Flow-Fractionation Device"
 excerpt: "Using highly precise VPP to sort tiny particles."
 header: 
   image: assets/img/Fluidic_Setup.jpeg
-  teaser: assets/img/Fluidic_Setup.png
+  teaser: assets/img/Fluidic_Setup.jpeg
 gallery:
   - image_path: assets/img/Fluidic_Setup.jpeg
   - image_path: assets/img/Fluidic_Syringe_Pump.jpeg
@@ -14,8 +14,6 @@ gallery:
 window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] } };
 </script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-# Resin-Printed Pinch Flow Fractionation Device
 
 ## Introduction
  
@@ -28,7 +26,7 @@ One application is separating red blood cells from blood. Takagi et al. did this
 <p align ="center">
   <img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
   </p>
-  <<p align="center"><em>Example of PFF being used for plasma treating.</em></p>
+  *Example of PFF being used for plasma treating.*
 
 ---
  
@@ -94,6 +92,7 @@ Insert a barb into each inlet and outlet of the finished device. Connect each in
 
 | ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Solution](/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
+| *Setting up PFF Device.* | *Syringe pump setup* |
  
 ## Results and Next Steps
 
@@ -103,9 +102,11 @@ The device did not sort the particles into separate outlets. By eye, the large p
  
 The device also leaked. The very small channel features likely did not print cleanly or did not bond to the glass, and the leak changed the flow through the device. Because the flow was not what we set, we cannot judge the design from this test.
 
-| ![Results](/assets/img/Fluidic_Results.png) | ![Leak](/assets/img/Fluidic_Leak.jpeg) |
-| :---: | :---: |
-| *Displacement of large particles.* | *Evidence of leak.* |
+![Results](/assets/img/Fluidic_Results.png) 
+*Displacement of large particles from narrow channels.
+
+![Leak](/assets/img/Fluidic_Leak.jpeg) 
+ *Evidence of leak.* 
 
 Changes for the next version:
  
