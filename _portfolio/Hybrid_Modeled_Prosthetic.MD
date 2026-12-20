@@ -36,13 +36,22 @@ My first iteration was largely experimental--the 3d scan of Ellie's hand was an 
  
 I initially wanted to avoid bulkiness as much as possible. My first design was completely elastic, with a harness around her hand and straps to hold the probe. I wanted the design to be comfortable and adjustable, so I tried to avoid making rigid parts. I had noticed in class, when she showed us an X-Ray of her hand, that she had retained all of the metacarpals on her left hand, providing structure and support to her palm. Therefore, a well designed harness contoured to the shape of her hand could comfortably slide onto her hand yet be tight enough to hold up a probe. Additionally, the lack of bulk would permit full range of motion of her wrist. To customize the fit, I utilized hybrid modeling in Fusion 360 to create a glove in the exact shape of her hand, like a mold, then cut a cross-back harness out of the glove. To hold the probe, I added two straps with buttons for an adjustable fit.
  
-**[ADD IMAGE] [ADD IMAGE]**
+<div style="text-align: center;">
+  <img src="/assets/img/Ellie_Harness_Front.jpeg" alt="Harness front" width="400">
+  <p><em>Front of harness</em></p>
+   <img src="/assets/img/Ellie_Harness_Back.jpeg" alt="Harness back" width="400">
+  <p><em>Back of harness</em></p>
+</div>
+
  
 ### Testing the harness
  
 I realized that the complex geometry of the harness was not easily translated into FFF. Once I was able to remove all of the supports on the harness, it was quite rough and misshapen. Not only was the surface uncomfortable against skin, but extensive supports had conflicted with the contour of the model. Though this same design could have been completed by printing flat pieces of TPU, I wanted to make the most of top-down modeling and the 3D scan of Ellie's hand we had the opportunity to model off of.
  
-**[ADD IMAGE]**
+<p align="center">
+  <img src="/assets/img/Ellie_Testing.jpeg" alt="Ellie testing design" width="400">
+</p>
+<p align="center"><em>Ellie trying on my first design.</em></p>
  
 As I expected, the harness was not very comfortable for Ellie, and she commented that the straps would be difficult to deal with while busy with patients. After testing with different models, Ellie decided that her main preferences were as follows:
  
@@ -61,7 +70,10 @@ I took inspiration from my car phone mount to make a rotating detent mechanism: 
  
 My first iteration was to test the detent mechanism and give me an idea of sizing, so I printed only the mount and the base in PLA for simplicity.
  
-**[ADD IMAGE]**
+<p align="center">
+  <img src="/assets/img/Ellie_Detent_Test.jpeg" alt="First detent try" width="400">
+</p>
+<p align="center"><em>Testing out the detent design.</em></p>
  
 With this, I noticed a couple of things:
  
@@ -72,17 +84,29 @@ With this, I noticed a couple of things:
  
 ### Iteration 2: Tough 1500 resin
  
-My second iteration was with Tough 1500 resin to have higher part precision and strength. This time, I added the features, including a cantilever snap hook to attach the strap. I also printed out straps in TPU. This iteration helped me to have a better understanding of how all the parts fit together. I adjusted the positioning of the pinch point, the contour of the mount, and the height of the lid. Additionally, I found that the crossed straps didn't provide the support needed to effectively turn the mount on the base.
+My second iteration was with Tough 1500 resin to have higher part precision and strength. This time, I added the features, including a cantilever snap hook to attach the strap. I also printed out straps in TPU. 
  
-**[ADD IMAGE] [ADD IMAGE]**
- 
+<p align="center">
+  <img src="/assets/img/Ellie_First_Detent1.jpeg" alt="First detent iteration with features" width="400">
+</p>
+ <img src="/assets/img/Ellie_First_Detent2" alt="First detent iteration with features" width="400">
+</p>
+<p align="center"><em>First detent iteration with features.</em></p>
+
+ This iteration helped me to have a better understanding of how all the parts fit together. I adjusted the positioning of the pinch point, the contour of the mount, and the height of the lid. Additionally, I found that the crossed straps didn't provide the support needed to effectively turn the mount on the base.
+
 ### Final model
  
 For my final model, I printed in PLA on the 3D printers. This final model included a slight curve on the mount to better fit the probe, a better-placed pinch point, and a slot for a wide strap. I obtained a wide elastic strap to wrap around her hand, which would be permanently sewn at the correct size to be easy to put on yet stable. I also iterated the TPU straps until they best fit the two probes we had. This model incorporated my initial adjustable strap idea, an effective and simple turning mechanism, and the comfort of an elastic band.
  
-**[ADD IMAGE] [ADD IMAGE] [ADD IMAGE]**
- 
- 
+<p align="center">
+  <img src="/assets/img/Ellie_Final1.jpeg" alt="First detent iteration with features" width="400">
+</p>
+ <img src="/assets/img/Ellie_Final2.jpeg" alt="First detent iteration with features" width="400">
+</p>
+<p align="center"><em>Final iteration.</em></p>
+
+ ##Fusion Model
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf7051a70f106455d4?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe> 
  
