@@ -11,7 +11,7 @@ header:
  
 ## Ellie's Need
  
-Ellie is a nurse who works in the Adult Emergency Department at Vanderbilt. She is one-handed: her left hand only has its carpals and metacarpals and is missing its phalanges. She has full function of her wrist, but without functional fingers she is unable to grasp objects with her left hand. Her right hand is fully functional and she has mastered many nursing skills with the use of one hand.
+Ellie is a nurse who works in the Adult Emergency Department at Vanderbilt. She is one-handed: her left hand only has its carpals and metacarpals and is missing its phalanges. She has full range of motion with her left wrist, but without functional fingers she is unable to grasp objects with her left hand. Her right hand is fully functional and she has mastered many nursing skills with the use of one hand.
  
 She is seeking to become ultrasound IV trained, a skill that will require additional assistance from her left hand. Ultrasounds are used to locate deeper or harder-to-find veins in patients for testing or medication administration. The ultrasound is operated via a handheld probe and manually scanning the patient's arm. However, Ellie currently has no effective way to hold the probe while simultaneously carrying out other necessary tasks with her other hand.
 
@@ -32,7 +32,7 @@ Top-down modeling was incredibly beneficial for this project because we were abl
  
 ### First iteration: adjustable straps and fitted harness
  
-I initially wanted to avoid bulkiness as much as possible. My first design was completely elastic, with a harness around her hand and straps to hold the probe. I wanted the design to be comfortable and adjustable, so I tried to avoid making rigid parts. I had noticed in class, when she showed us an X-Ray of her hand, that she had retained all of the metacarpals on her left hand, providing structure and support to her palm. Therefore, a well designed harness contoured to the shape of her hand could comfortably slide onto her hand yet be tight enough to hold up a probe. Additionally, the lack of bulk would permit full range of motion of her wrist. To customize the fit, I utilized hybrid modeling in Fusion 360 to create a glove in the exact shape of her hand, like a mold, then cut a cross-back harness out of the glove. To hold the probe, I added two straps with buttons for an adjustable fit.
+I initially wanted to avoid bulkiness as much as possible. My first design was completely elastic, with a harness around her hand and straps to hold the probe. I wanted the design to be comfortable and adjustable, so I tried to avoid making rigid parts. I had noticed in class, when she showed us an xi-ray of her hand, that she had retained all of the metacarpals on her left hand, providing structure and support to her palm. Therefore, a well designed harness contoured to the shape of her hand could comfortably slide onto her hand yet be tight enough to hold up a probe. Additionally, the lack of bulk would permit full range of motion of her wrist. To customize the fit, I utilized hybrid modeling in Fusion 360 to create a glove in the exact shape of her hand, like a mold, then cut a cross-back harness out of the glove. To hold the probe, I added two straps with buttons for an adjustable fit.
  
 | ![Harness front](/assets/img/Ellie_Harness_Front.jpeg) | ![Harness back](/assets/img/Ellie_Harness_Back.jpeg) |
 | :---: | :---: |
