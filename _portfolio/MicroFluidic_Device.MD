@@ -55,7 +55,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
  
 **Outlet placement.** The calculated particle positions are 1.112 mm for the small particles and 2.636 mm for the large particles, measured across the wide enhancing segment. That is a gap of about 1.5 mm. The small-particle outlet is centered on 1.112 mm, the large-particle outlet on 2.636 mm, and the boundary between them falls in the particle-free gap. The sink carries the buffer outlet.
  
-**Equal flow at the outlets.** If one outlet resists flow more than the others, fluid shifts toward its neighbors and carries particles into the wrong stream. To avoid this, each outlet is pulled by its own syringe pump at a set rate. Channel resistance and tubing differences then do not decide the flow split. [Add anything else you did, such as matching tubing lengths.]
+**Equal flow at the outlets.** If one outlet resists flow more than the others, fluid shifts toward its neighbors and carries particles into the wrong stream. To avoid this, each outlet is pulled by its own syringe pump at a set rate. Channel resistance and tubing differences then do not decide the flow split. [Add anything else you did, such as matching tubing lengths.] 
  
 ---
  
@@ -87,7 +87,7 @@ Insert a barb into each inlet and outlet of the finished device. Connect each in
  
 ## Results and Next Steps
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yijnhEEETzg" title="PFF device test" frameborder="0" allowfullscreen></iframe>
+{% include video id="yijnhEEETzg" provider="youtube" %}
 
 The device did not sort the particles into separate outlets. By eye, the large particles moved toward the position we calculated (about 2.6 mm), so the enhancing segment appears to be working, but the outlet channels were too narrow. The narrow outlets resisted flow, and the large particles were pulled into the top outlet instead of reaching their own.
  
@@ -109,5 +109,5 @@ Changes for the next version:
  
 1. Yamada, M.; Nakashima, M.; Seki, M. Pinched Flow Fractionation: Continuous Size Separation of Particles Utilizing a Laminar Flow Profile in a Pinched Microchannel. *Anal. Chem.* **2004**, *76* (18), 5465–5471. [https://doi.org/10.1021/ac049863r](https://doi.org/10.1021/ac049863r)
 2. Vig, A. L.; Kristensen, A. Separation Enhancement in Pinched Flow Fractionation. *Appl. Phys. Lett.* **2008**, *93* (20), 203507. [https://doi.org/10.1063/1.3028652](https://doi.org/10.1063/1.3028652)
-3. Takagi, J.; Yamada, M.; Yasuda, M.; Seki, M. Continuous Particle Separation in a Microchannel Having Asymmetrically Arranged Multiple Branches. *Lab Chip* **2005**, *5* (7), 778–784. [https://doi.org/10.1039/b501885d](https://doi.org/10.1039/b501885d)
-4. Venzac, B.; Deng, S.; Mahmoud, Z.; Lenferink, A.; Costa, A.; Bray, F.; Otto, C.; Rolando, C.; Le Gac, S. PDMS Curing Inhibition on 3D-Printed Molds: Why? Also, How to Avoid It? *Anal. Chem.* **2021**, *93* (19), 7180–7187. [https://doi.org/10.1021/acs.analchem.0c04944](https://doi.org/10.1021/acs.analchem.0c04944)
+3. Takagi, J.; Yamada, M.; Yasuda, M.; Seki, M. Continuous Particle Separation in a Microchannel Having Asymmetrically Arranged Multiple Branches. *Lab Chip* **2005**, *5* (778–784). [https://doi.org/10.1039/b501885d](https://doi.org/10.1039/b501885d)
+4. Venzac, B.; Deng, S.; Mahmoud, Z.; Lenferink, A.; Costa, A.; Bray, F.; Otto, C.; Rolando, C.; Le Gac, S. PDMS Curing Inhibition on 3D-Printed Molds: Why? Also, How to Avoid It? *Anal. Chem.* **2021**, *93* (7180–7187). [https://doi.org/10.1021/acs.analchem.0c04944](https://doi.org/10.1021/acs.analchem.0c04944)
