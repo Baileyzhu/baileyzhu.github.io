@@ -94,7 +94,7 @@ The device did not sort the particles into separate outlets. By eye, the large p
  
 The device also leaked. The very small channel features likely did not print cleanly or did not bond to the glass, and the leak changed the flow through the device. Because the flow was not what we set, we cannot judge the design from this test.
 
-| ![Result](/assets/img/Fluidic_Results.png) | ![Device](/assets/img/Fluidic_Leak.jpeg) |
+| ![Results](/assets/img/Fluidic_Results.png) | ![Leak](/assets/img/Fluidic_Leak.jpeg) |
 | :---: | :---: |
 | *Figure 1. Displacement of large particles.* | *Figure 2. Evidence of leak.* |
 
