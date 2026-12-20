@@ -3,7 +3,7 @@ title: "MicroFluidic Device"
 excerpt: "Using highly precise VPP to sort tiny particles."
 header: 
   image: assets/img/Fluidic_Setup.jpeg
-  teaser: assets/img/Fluidic_Results.png
+  teaser: assets/img/Fluidic_Setup.png
 gallery:
   - image_path: assets/img/Fluidic_Setup.jpeg
   - image_path: assets/img/Fluidic_Syringe_Pump.jpeg
