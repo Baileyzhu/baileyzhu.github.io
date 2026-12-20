@@ -20,6 +20,7 @@ Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the
 One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
 
 <img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
+*Example of PFF being used for plasma treating.*
 
 ---
  
@@ -56,7 +57,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
  
 **Outlet placement.** The calculated particle positions are 1.112 mm for the small particles and 2.636 mm for the large particles, measured across the wide enhancing segment. That is a gap of about 1.5 mm. The small-particle outlet is centered on 1.112 mm, the large-particle outlet on 2.636 mm, and the boundary between them falls in the particle-free gap. The sink carries the buffer outlet.
  
-**Equal flow at the outlets.** If one outlet resists flow more than the others, fluid shifts toward its neighbors and carries particles into the wrong stream. To avoid this, each outlet is pulled by its own syringe pump at a set rate. Channel resistance and tubing differences then do not decide the flow split. [Add anything else you did, such as matching tubing lengths.]
+**Equal flow at the outlets.** If one outlet resists flow more than the others, fluid shifts toward its neighbors and carries particles into the wrong stream. To avoid this, each outlet is pulled by its own syringe pump at a set rate. Channel resistance and tubing differences then do not decide the flow split. 
  
 ---
  
@@ -76,7 +77,7 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 
 | ![Mold](/assets/img/Fluidic_Cast.jpeg) | ![Device](/assets/img/Fluidic_Print.jpeg) |
 | :---: | :---: |
-| *Figure 1. Resin-printed mold.* | *Figure 2. Final device on glass.* |
+| *Resin-printed mold.* | *Final device on glass.* |
 
 ---
 ## Setup
@@ -96,7 +97,7 @@ The device also leaked. The very small channel features likely did not print cle
 
 | ![Results](/assets/img/Fluidic_Results.png) | ![Leak](/assets/img/Fluidic_Leak.jpeg) |
 | :---: | :---: |
-| *Figure 1. Displacement of large particles.* | *Figure 2. Evidence of leak.* |
+| *Displacement of large particles.* | *Evidence of leak.* |
 
 Changes for the next version:
  
