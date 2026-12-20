@@ -19,7 +19,8 @@ Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the
  
 One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
 
-<img src="assets/img/Flu" alt="Short description" width="400">
+<img src="assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
+
 ---
  
 ## Design
@@ -77,16 +78,24 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 | *Figure 1. Resin-printed mold.* | *Figure 2. Final device on glass.* |
 
 ---
+## Setup
+ 
+Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
+| ![Setup](assets/img/Fluidic_Setup.jpeg) | ![Device](assets/img/Fluidic_Particle_Solution.jpeg) |
+| :---: | :---: |
+---
  
 ## Results and Next Steps
 
-*Video: the device during testing. [Watch on YouTube](https://youtu.be/yijnhEEETzg).*
+<iframe width="560" height="315" src="https://youtu.be/yijnhEEETzg" title="PFF device test" frameborder="0" allowfullscreen></iframe>
 
 The device did not sort the particles into separate outlets. By eye, the large particles moved toward the position we calculated (about 2.6 mm), so the enhancing segment appears to be working, but the outlet channels were too narrow. The narrow outlets resisted flow, and the large particles were pulled into the top outlet instead of reaching their own.
  
 The device also leaked. The very small channel features likely did not print cleanly or did not bond to the glass, and the leak changed the flow through the device. Because the flow was not what we set, we cannot judge the design from this test.
 
-<img src="assets/img/" alt="Short description" width="400">
+| ![Result](assets/img/Fluidic_Results.png) | ![Device](assets/img/Fluidic_Leak.jpeg) |
+| :---: | :---: |
+| *Figure 1. Displacement of large particles.* | *Figure 2. Evidence of leak.* |
 
 Changes for the next version:
  
@@ -94,16 +103,7 @@ Changes for the next version:
 - Increase the smallest channel dimensions, staying inside the printer limits, so they print and bond reliably.
 - Print and test until the device holds pressure without leaking before running particles.
  
- 
-## Pictures
- 
-![Resin-printed mold](images/mold.jpg)
-*Figure 1. Resin-printed mold after post-processing.*
- 
-![Final PDMS device on glass](images/device.jpg)
-*Figure 2. Final device bonded to glass.*
- 
----
+
  
 ## References
  
