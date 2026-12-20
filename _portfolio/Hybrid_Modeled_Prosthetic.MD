@@ -24,7 +24,9 @@ She is seeking to become ultrasound IV trained, a skill that will require additi
  
 ## Top-Down and Hybrid Modeling
  
-My CAD projects thus far have been built using bottom-up modeling, where I make parts separately and put them together in an assembly file. However, top-down modeling involves designing new parts inside the assembly, which allows designs to be referenced off of existing part geometry. Hybrid modeling involves a mix: parts made outside and inside of the assembly. Top-down modeling was incredibly beneficial for this project because we were able to obtain 3D models of Ellie's hand and the ultrasound probes she would be using. Easy referencing of part geometry was essential in efficiently building highly customized designs like these.
+My CAD projects thus far have been built using bottom-up modeling, where I make parts separately and put them together in an assembly file. However, top-down modeling involves designing new parts inside the assembly, which allows designs to be referenced off of existing part geometry. Hybrid modeling involves a mix: parts made outside and inside of the assembly. 
+
+Top-down modeling was incredibly beneficial for this project because we were able to obtain 3D models of Ellie's hand and the ultrasound probes she would be using. Easy referencing of part geometry is essential in efficiently building highly customized designs like these. For example, I could use the probe to cut a contour on my probe mount, and I used the 3D scan of Ellie's hand to create a precisely dimensioned harness.
 
 # Design Rationale and Iterations
  
