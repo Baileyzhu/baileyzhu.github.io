@@ -47,7 +47,7 @@ Here $$R_E$$ is the resistance of the enhancing segment (narrow part plus wide p
 **Goal:** I wanted the largest possible gap between the small and large particle positions so each outlet could catch one size. The gap grows with $$R_E/R_S$$, so I made the enhancing segment long and narrow, which raises $$R_E$$. I kept the pinch at a 2:1 width to height ratio and the broad segment above 10:1. A wide, shallow channel keeps the flow laminar. A 1.5 mm height also lets the 150 µm particles pass without clogging and keeps the mold easy to print and release.
 
 ![Diagram of device with key dimensions noted.](/assets/img/Fluidic_Measurements.png)
-*Diagram of device with key dimensions noted.*
+*Diagram of my device with key dimensions noted.*
 
 | Feature | Dimension (mm) |
 | --- | --- |
