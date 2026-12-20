@@ -3,7 +3,7 @@ title: "Hybrid-Modeled Prosthetic"
 excerpt: "Customized device to help a nurse operate ultrasound probes."
 header: 
   image: assets/img/Ellie_testing.jpeg
-  teaser: assets/img/Ellie_Final2.jpeg
+  teaser: assets/img/Ellie_testing.jpeg
 
 ---
 
@@ -15,9 +15,11 @@ Ellie is a nurse who works in the Adult Emergency Department at Vanderbilt. She 
  
 She is seeking to become ultrasound IV trained, a skill that will require additional assistance from her left hand. Ultrasounds are used to locate deeper or harder-to-find veins in patients for testing or medication administration. The ultrasound is operated via a handheld probe and manually scanning the patient's arm. However, Ellie currently has no effective way to hold the probe while simultaneously carrying out other necessary tasks with her other hand.
 
+
 | ![Ellie's hand](/assets/img/Ellie_Hand.jpeg) | ![Ultrasound probe](/assets/img/Ellie_Ultrasound_Probe.jpeg) |
 | :---: | :---: |
 | *Ellie's hand* | *Ultrasound probe*|
+
 ---
  
 ## Top-Down and Hybrid Modeling
@@ -39,7 +41,7 @@ I initially wanted to avoid bulkiness as much as possible. My first design was c
 I realized that the complex geometry of the harness was not easily translated into FFF. Once I was able to remove all of the supports on the harness, it was quite rough and misshapen. Not only was the surface uncomfortable against skin, but extensive supports had conflicted with the contour of the model. Though this same design could have been completed by printing flat pieces of TPU, I wanted to make the most of top-down modeling and the 3D scan of Ellie's hand we had the opportunity to model off of.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Testing.jpeg" alt="Ellie testing design" width="250">
+  <img src="/assets/img/Ellie_Testing.jpeg" alt="Ellie testing design" width="400">
 </p>
 <p align="center"><em>Ellie trying on my first design.</em></p>
  
@@ -61,7 +63,7 @@ I took inspiration from my car phone mount to make a rotating detent mechanism: 
 My first iteration was to test the detent mechanism and give me an idea of sizing, so I printed only the mount and the base in PLA for simplicity.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Detent_Test.jpeg" alt="First detent try" width="250">
+  <img src="/assets/img/Ellie_Detent_Test.jpeg" alt="First detent try" width="400">
 </p>
 <p align="center"><em>Testing out the detent design.</em></p>
  
@@ -89,7 +91,7 @@ For my final model, I printed in PLA on the 3D printers. This final model includ
  
 
 | ![Final iteration](/assets/img/Ellie_Final1.jpeg) | ![Final iteration](/assets/img/Ellie_Final2.jpeg) | ![Final iteration](/assets/img/Ellie_Final_Closeup2.jpeg) |
-| :---: | :---: |
+| :---: | :---: | :---: |
 | *Final iteration* | 
  
  ## Fusion Model
