@@ -26,7 +26,7 @@ One application is separating red blood cells from blood. Takagi et al. did this
 <p align ="center">
   <img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
   </p>
-  *Example of PFF being used for plasma treating.*
+  <p align="center"><em>Example of PFF used for plasma treating.</em></p>
 
 ---
  
