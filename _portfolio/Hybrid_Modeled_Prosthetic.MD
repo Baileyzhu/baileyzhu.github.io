@@ -2,8 +2,8 @@
 title: "Hybrid-Modeled Prosthetic"
 excerpt: "Customized device to help a nurse operate ultrasound probes."
 header: 
-  image: assets/img/Ellie_testing.jpeg
-  teaser: assets/img/Ellie_testing.jpeg
+  image: assets/img/Ellie_Testing.jpeg
+  teaser: assets/img/Ellie_Testing.jpeg
 
 ---
 
