@@ -15,13 +15,9 @@ Ellie is a nurse who works in the Adult Emergency Department at Vanderbilt. She 
  
 She is seeking to become ultrasound IV trained, a skill that will require additional assistance from her left hand. Ultrasounds are used to locate deeper or harder-to-find veins in patients for testing or medication administration. The ultrasound is operated via a handheld probe and manually scanning the patient's arm. However, Ellie currently has no effective way to hold the probe while simultaneously carrying out other necessary tasks with her other hand.
 
-<div style="text-align: center;">
-  <img src="/assets/img/Ellie_Hand.jpeg" alt="Ellie's left hand" width="400">
-  <p><em>Ellie's hand</em></p>
-   <img src="/assets/img/Ellie_Ultrasound_Probe.jpeg" alt="Ultrasound probe" width="400">
-  <p><em>Ultrasound probe</em></p>
-</div>
-
+| ![Ellie's hand](/assets/img/Ellie_Hand.jpeg) | ![Ultrasound probe](/assets/img/Ellie_Ultrasound_Probe.jpeg) |
+| :---: | :---: |
+| *Ellie's hand* | *Ultrasound probe*|
 ---
  
 ## Top-Down and Hybrid Modeling
@@ -34,20 +30,16 @@ My CAD projects thus far have been built using bottom-up modeling, where I make 
  
 I initially wanted to avoid bulkiness as much as possible. My first design was completely elastic, with a harness around her hand and straps to hold the probe. I wanted the design to be comfortable and adjustable, so I tried to avoid making rigid parts. I had noticed in class, when she showed us an X-Ray of her hand, that she had retained all of the metacarpals on her left hand, providing structure and support to her palm. Therefore, a well designed harness contoured to the shape of her hand could comfortably slide onto her hand yet be tight enough to hold up a probe. Additionally, the lack of bulk would permit full range of motion of her wrist. To customize the fit, I utilized hybrid modeling in Fusion 360 to create a glove in the exact shape of her hand, like a mold, then cut a cross-back harness out of the glove. To hold the probe, I added two straps with buttons for an adjustable fit.
  
-<div style="text-align: center;">
-  <img src="/assets/img/Ellie_Harness_Front.jpeg" alt="Harness front" width="400">
-  <p><em>Front of harness</em></p>
-   <img src="/assets/img/Ellie_Harness_Back.jpeg" alt="Harness back" width="400">
-  <p><em>Back of harness</em></p>
-</div>
-
+| ![Harness front](/assets/img/Ellie_Harness_Front.jpeg) | ![Harness back](/assets/img/Ellie_Harness_Back.jpeg) |
+| :---: | :---: |
+| *Front of harness* | *Back of harness*|
  
 ### Testing the harness
  
 I realized that the complex geometry of the harness was not easily translated into FFF. Once I was able to remove all of the supports on the harness, it was quite rough and misshapen. Not only was the surface uncomfortable against skin, but extensive supports had conflicted with the contour of the model. Though this same design could have been completed by printing flat pieces of TPU, I wanted to make the most of top-down modeling and the 3D scan of Ellie's hand we had the opportunity to model off of.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Testing.jpeg" alt="Ellie testing design" width="400">
+  <img src="/assets/img/Ellie_Testing.jpeg" alt="Ellie testing design" width="250">
 </p>
 <p align="center"><em>Ellie trying on my first design.</em></p>
  
@@ -69,7 +61,7 @@ I took inspiration from my car phone mount to make a rotating detent mechanism: 
 My first iteration was to test the detent mechanism and give me an idea of sizing, so I printed only the mount and the base in PLA for simplicity.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Detent_Test.jpeg" alt="First detent try" width="400">
+  <img src="/assets/img/Ellie_Detent_Test.jpeg" alt="First detent try" width="250">
 </p>
 <p align="center"><em>Testing out the detent design.</em></p>
  
@@ -91,6 +83,10 @@ My second iteration was with Tough 1500 resin to have higher part precision and 
 </p>
 <p align="center"><em>First detent iteration with features.</em></p>
 
+| ![First iteration](/assets/img/Ellie_First_Detent1.jpeg) | ![First iteration](/assets/img/Ellie_First_Detent2.jpeg) |
+| :---: | :---: |
+| *First iteration with features* | 
+
  This iteration helped me to have a better understanding of how all the parts fit together. I adjusted the positioning of the pinch point, the contour of the mount, and the height of the lid. Additionally, I found that the crossed straps didn't provide the support needed to effectively turn the mount on the base.
 
 ### Final model
@@ -98,15 +94,18 @@ My second iteration was with Tough 1500 resin to have higher part precision and 
 For my final model, I printed in PLA on the 3D printers. This final model included a slight curve on the mount to better fit the probe, a better-placed pinch point, and a slot for a wide strap. I obtained a wide elastic strap to wrap around her hand, which would be permanently sewn at the correct size to be easy to put on yet stable. I also iterated the TPU straps until they best fit the two probes we had. This model incorporated my initial adjustable strap idea, an effective and simple turning mechanism, and the comfort of an elastic band.
  
 <p align="center">
-  <img src="/assets/img/Ellie_Final1.jpeg" alt="Final detent iteration with features" width="400">
+  <img src="/assets/img/Ellie_Final1.jpeg" alt="Final detent iteration with features" width="100">
 </p>
- <img src="/assets/img/Ellie_Final2.jpeg" alt="Final detent iteration with features" width="400">
+ <img src="/assets/img/Ellie_Final2.jpeg" alt="Final detent iteration with features" width="100">
 </p>
- <img src="/assets/img/Ellie_Final_Closeup2.jpeg" alt="Final detent iteration with features" width="400">
+ <img src="/assets/img/Ellie_Final_Closeup2.jpeg" alt="Final detent iteration with features" width="100">
 </p>
 <p align="center"><em>Final iteration of Ellie's device.</em></p>
 
- ##Fusion Model
+| ![Final iteration](/assets/img/Ellie_Final1.jpeg) | ![Final iteration](/assets/img/Ellie_Final2.jpeg) | ![Final iteration](/assets/img/Ellie_Final_Closeup2.jpeg) |
+| :---: | :---: |
+| *Final iteration* | 
+ ## Fusion Model
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf7051a70f106455d4?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe> 
  
@@ -115,9 +114,9 @@ For my final model, I printed in PLA on the 3D printers. This final model includ
  
 The final design uses three materials: PLA for the mount and base, TPU for the straps that hold the probe, and a wide elastic strap with a rubber grip that wraps around Ellie's hand. 
 
-**Skin contact.** The elastic strap rests on the skin of her hand for the longest time, so I chose a wide, soft strap. A wide strap spreads out pressure, and the rubber keeps the device from sliding. The PLA base sits [against her palm / above the strap: confirm]. PLA is rigid and its printed surface has layer lines, so [I kept it off the skin / I would smooth or cover it: confirm]. None of these materials were tested to a medical biocompatibility standard.
+**Skin contact.** The elastic strap rests on the skin of her hand for the longest time, so I chose a wide, soft strap. A wide strap spreads out pressure, and the rubber keeps the device from sliding. The PLA base sits against her palm, sized for comfort. PLA is rigid and its printed surface has layer lines, but I ensured the side against her skin wouldn't have supports to maximize smoothness. 
  
-**Wipe compatibility.** Ellie works in an emergency department, so the device will be wiped between patients. Hospital wipes use different disinfectants, including alcohol with quaternary ammonium compounds, bleach, and hydrogen peroxide. A fabric elastic strap is porous. It absorbs liquid, stays damp, and is hard to wipe clean, which makes it the weakest part of this design for wipeability. The PLA and TPU parts have solid surfaces that can be wiped, but layer lines can hold residue, and repeated exposure to disinfectants can change the strength or surface of a printed material. [Say whether you tested a wipe on a printed sample.] For these reasons I would replace the elastic with silicone, which is smooth, non-porous, and easier to wipe.
+**Wipe compatibility.** Ellie works in an emergency department, so the device will be wiped between patients. Hospital wipes use different disinfectants, including alcohol with quaternary ammonium compounds, bleach, and hydrogen peroxide. A fabric elastic strap is porous. It absorbs liquid, stays damp, and is hard to wipe clean, which makes it the weakest part of this design for wipeability. The PLA and TPU parts have solid surfaces that can be wiped, but layer lines can hold residue, and repeated exposure to disinfectants can change the strength or surface of a printed material. For these reasons I would replace the elastic with silicone, which is smooth, non-porous, and easier to wipe.
  
 ---
  
@@ -127,14 +126,12 @@ There are many ways that this design could improve, which includes but isn't lim
  
 - I'd replace the cantilever lever to attach the mount to the base with something sturdier, like a screw. The cantilever was too small and broke off, and I used heat set inserts to add an M4 screw, which was more stable but stuck out. This could definitely be incorporated into the design in a smoother fashion.
 - I'd replace the elastic band that I used with a silicone material that would be easier to wipe off.
-- I'd use a more elastic material for the straps, so that it could be more universal and hold the probes tighter.
-- I definitely preferred the resin print, which I wasn't able to use for the final iteration due to time constraints.
+- I'd use a more elastic material than 95A/80A TPU for the straps, so that it could be more universal and hold the probes tighter.
+- I definitely preferred the strength, the precision, and general look of the resin print, which I wasn't able to use for the final iteration due to time constraints. Future iterations would be done with VPP. 
  
 ---
 
 ## Gallery
- 
-**Printed model on its own**
  
 | | | |
 | :---: | :---: | :---: |
