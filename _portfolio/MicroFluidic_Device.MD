@@ -21,7 +21,7 @@ Pinched flow fractionation (PFF) sorts particles by size using only laminar flow
  
 Enhanced PFF (EPFF) adds a snake-like divider to the wide section. One path (the sink) removes most of the buffer. The other path (the enhancing segment) carries only the thin particle stream and spreads it a second time. This increased separation by up to 70% in the original study ([Vig & Kristensen, 2008](https://doi.org/10.1063/1.3028652)).
  
-One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like ours could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
+One application is separating red blood cells from blood. Takagi et al. did this with a PFF-based device ([Takagi et al., 2005](https://doi.org/10.1039/b501885d)). A filter would clog as cells and debris build up. PFF has no membrane to clog, runs continuously, and needs only syringe pumps. A device like this one could also sort microplastics in water samples or two size classes of microcarrier beads in cell culture.
 
 <p align ="center">
   <img src="/assets/img/Plasma-Treating-Image (2).jpg" alt="Short description" width="400">
