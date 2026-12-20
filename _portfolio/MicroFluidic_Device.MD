@@ -81,13 +81,13 @@ Here $R_E$ is the resistance of the enhancing segment (narrow part plus wide par
 ## Setup
  
 Insert a barb into each inlet and outlet of the finished device. Connect each inlet to its syringe pump: one for the particle solution and one for the buffer. Connect each outlet to its own syringe pump, which withdraws fluid at the set rate for that outlet.
-| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device](/assets/img/Fluidic_Particle_Solution.jpeg) |
+| ![Setup](/assets/img/Fluidic_Setup.jpeg) | ![Device (/assets/img/Fluidic_Particle_Solution.jpeg) |
 | :---: | :---: |
 ---
  
 ## Results and Next Steps
 
-<iframe width="560" height="315" src="https://youtu.be/yijnhEEETzg" title="PFF device test" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yijnhEEETzg" title="PFF device test" frameborder="0" allowfullscreen></iframe>
 
 The device did not sort the particles into separate outlets. By eye, the large particles moved toward the position we calculated (about 2.6 mm), so the enhancing segment appears to be working, but the outlet channels were too narrow. The narrow outlets resisted flow, and the large particles were pulled into the top outlet instead of reaching their own.
  
